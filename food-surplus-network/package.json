@@ -1,0 +1,26 @@
+{
+  "name": "food-surplus-network",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hyperlocal food-rescue platform for India \u2014 restaurants, NGOs, volunteers and citizens rescuing surplus food.",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "postinstall": "node scripts/setup.js",
+    "dev": "node scripts/dev.js",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "seed": "npm run seed --workspace=server",
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=server",
+    "test": "npm run test --workspace=server",
+    "check": "npm run check --workspace=server && npm run build --workspace=client"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
